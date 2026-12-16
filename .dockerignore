@@ -1,0 +1,18 @@
+# Exclude local environment secrets, virtualenvs, caches, and backups from Docker image
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+backups/*.sql
+backups/*.dump
+backups/*.tar
+backups/*.gz
+*.log
+.DS_Store

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+instance/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Database & Backups (do not commit sensitive dumps)
+*.db
+*.sqlite3
+backups/*.sql
+backups/*.dump
+backups/*.tar
+backups/*.gz
+
+# Logs
+*.log
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
